@@ -9,3 +9,11 @@ Command-Search allows developers to search a shared command history like the [fi
 * **Contributor** uses **uploader** to upload their command history onto a blob storage place.
 * **Publisher** are executed every T days (or triggered by a developer). It organized the command histories, and store structured data for searching in **database**.
 * **User** visit our **web server** to access the tool.
+
+# Blob Storage
+
+gs://command-search/
+
+# Uploader
+
+Uploads $HISTFILE file gs://command-search/histfiles/ and write meta entry to database.
